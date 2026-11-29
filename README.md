@@ -57,3 +57,7 @@ Open https://t.me/N3mak_bot?start=gh_readme and type `/blue yourdomain.com`.
 ## For maintainers of directories
 
 The agent runs 24/7 on a single service, keeps its own state in Postgres, and pays for itself with Telegram Stars. If you list tools for small businesses, this one needs no signup and no dashboard.
+
+## Shared N3mak Research Infrastructure
+
+This project uses the central N3mak Parallel Research Hub for sourced web research, evidence extraction and cross-project intelligence. Integration architecture, secure gateway endpoints, project routing and activation status: https://github.com/Namak7678/N3mak_Bot/blob/main/docs/PLATFORM/PARALLEL_CROSS_PROJECT_INTEGRATION.md
